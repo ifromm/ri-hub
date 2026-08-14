@@ -1,0 +1,338 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive" />
+  <meta name="bingbot" content="noindex, nofollow" />
+  <title>VNRI / VFFI – Modul University Vienna</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand-red: #0162EA; }
+    .brand-heading { color: var(--brand-red); }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-gray-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/90 border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <svg id="rihubLogo" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" class="rounded"><rect width="40" height="40" fill="var(--brand-red)"/><text x="8" y="17" font-size="12" font-weight="700" fill="#fff">RI</text><text x="6" y="31" font-size="12" font-weight="700" fill="#fff">HUB</text></svg>
+        <div class="leading-tight">
+        <div class="font-semibold" id="nameLong">Vienna Network for Research and Innovation (VNRI)</div>
+        <div class="text-xs text-gray-500" id="nameLongAlt">Verein zur Förderung der Forschung und Innovation(VFFI)</div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#home" class="hover:text-black" id="navHome">Home</a>
+        <a href="#about" class="hover:text-black" id="navAbout">About</a>
+        <a href="#activities" class="hover:text-black" id="navActivities">Activities</a>
+        <a href="#projects" class="hover:text-black" id="navProjects">Projects</a>
+        <a href="#membership" class="hover:text-black" id="navMembership">Membership</a>
+        <a href="#contact" class="hover:text-black" id="navContact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="langToggle" class="inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm shadow-sm hover:bg-gray-50">DE</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="uppercase tracking-wide text-xs text-gray-500 mb-2" id="heroKicker">Research • Innovation • Collaboration</p>
+        <h1 class="text-3xl md:text-5xl font-bold mb-4 brand-heading" id="heroTitle">Connecting MU Vienna researchers with industry and society</h1>
+        <p class="text-lg text-gray-700 mb-6" id="heroSubtitle">We are a non-profit association fostering interdisciplinary research and translating insights into practice across tourism, sustainability, and information technology.</p>
+        <a href="#activities" class="inline-flex items-center gap-2 rounded-full bg-black text-white px-5 py-3 text-sm hover:opacity-90" id="heroCta">Explore our work</a>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-inner bg-transparent flex items-center justify-center" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="w-3/4 h-auto" role="img" aria-label="RI HUB logo">
+            <rect width="200" height="200" rx="28" fill="var(--brand-red)"/>
+            <text x="50%" y="44%" font-size="86" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">RI</text>
+            <text x="50%" y="72%" font-size="44" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">HUB</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro bullets -->
+  <section class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+      <div class="mb-6 text-gray-700" id="homeLead">The VNRI/VFFI supports Vienna's academic community with a friendly, professional network for research and development.</div>
+      <div class="grid md:grid-cols-3 gap-6" id="homeBullets"></div>
+    </div>
+  </section>
+
+  <!-- About / Team -->
+  <section id="about" class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading" id="aboutTitle">About</h2>
+      <p class="text-gray-700 mb-6" id="aboutIntro">We are a community of MU Vienna researchers and partners committed to excellent, impactful research.</p>
+      <h3 class="text-lg font-medium mb-2" id="teamTitle">Our Team</h3>
+      <p class="text-gray-700 mb-4" id="teamIntro">Board and coordinators (expandable with names/photos later):</p>
+      <div class="grid md:grid-cols-4 gap-4" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section id="activities" class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading" id="activitiesTitle">Activities</h2>
+      <p class="text-gray-700 mb-6" id="activitiesIntro">We support and organize formats that move research forward and make it visible:</p>
+      <ul class="grid md:grid-cols-2 gap-4 list-disc pl-6" id="activitiesList"></ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading" id="projectsTitle">Projects</h2>
+      <p class="text-gray-700 mb-6" id="projectsIntro">Our members contribute to national and international projects, with emphasis on:</p>
+      <div class="grid md:grid-cols-2 gap-4" id="projectsGrid"></div>
+      <p class="text-gray-700 mt-6" id="projectsOutro">We welcome interdisciplinary collaborations within MU and with external partners. Get in touch to discuss ideas.</p>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 py-16">
+	<a href="https://www.ri-hub.at/VNRI_Gender_Equality_Plan.pdf" target=_blank>Gender and Equality Plan</a>
+    </div>
+  </section>
+
+  <!-- Membership -->
+  <section id="membership" class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading" id="membershipTitle">Membership</h2>
+      <p class="text-gray-700 mb-6" id="membershipIntro">Membership is open to individuals and institutions aligned with our objectives.</p>
+      <h3 class="text-lg font-medium mb-2" id="typesTitle">We distinguish:</h3>
+      <div class="grid md:grid-cols-3 gap-4 mb-6" id="typesGrid"></div>
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 p-6 rounded-2xl bg-gray-900 text-white">
+        <p class="md:max-w-3xl" id="howToJoin">Interested in joining? Send us a short note with your affiliation and interests. The board reviews applications on a rolling basis.</p>
+        <a id="mailtoBoard" href="mailto:admin@ri-hub.ac.at?subject=VNRI%20Membership%20Inquiry" class="inline-flex items-center gap-2 rounded-full bg-white text-gray-900 px-5 py-3 text-sm hover:bg-gray-100">Contact the board</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading" id="contactTitle">Contact</h2>
+      <p class="text-gray-700 mb-6" id="contactIntro">Have a question or want to join? Use the form and we’ll get back to you.</p>
+      <form class="grid gap-4 max-w-2xl" id="contactForm">
+        <div class="grid gap-1">
+          <label class="text-sm font-medium" for="name" id="labelName">Your name</label>
+          <input id="name" required class="border rounded-xl px-3 py-2" />
+        </div>
+        <div class="grid gap-1">
+          <label class="text-sm font-medium" for="email" id="labelEmail">Email</label>
+          <input id="email" type="email" required class="border rounded-xl px-3 py-2" />
+        </div>
+        <div class="grid gap-1">
+          <label class="text-sm font-medium" for="message" id="labelMessage">Message (optional)</label>
+          <textarea id="message" rows="5" class="border rounded-xl px-3 py-2"></textarea>
+        </div>
+        <label class="inline-flex items-center gap-2 text-sm">
+          <input type="checkbox" id="join" /> <span id="labelJoin">I’d like to apply for membership</span>
+        </label>
+        <button type="submit" class="inline-flex items-center gap-2 rounded-full bg-black text-white px-5 py-3 text-sm hover:opacity-90" id="sendBtn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-10 text-sm text-gray-600">
+      <div class="font-medium" id="footerLine1">VNRI/VFFI – Vienna Network for Research and Innovation at Modul University</div>
+      <div id="footerLine2">Non-profit association based in Vienna</div>
+      <div class="mt-2">
+        <a href="#impressum" class="underline decoration-[var(--brand-red)] decoration-2 underline-offset-4">Impressum / Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Impressum & Privacy -->
+  <section id="impressum" class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading">Impressum / Legal Notice</h2>
+      <p class="text-gray-700 mb-4"><strong>Verein zur Förderung der Forschung und Innovation der Modul University Vienna (VFFI)</strong><br>
+      English name: Vienna Network for Research and Innovation at Modul University (VNRI)</p>
+      <p class="text-gray-700 mb-2">Address: Am Kahlenberg 1, 1190 Wien, Austria<br>
+      Email: <a href="mailto:admin@ri-hub.ac.at" class="text-[var(--brand-red)] hover:underline">admin@ri-hub.ac.at</a><br>
+      Legal form: Non-profit Association (Verein)<br>
+      ZVR-No.: 1559837367<br>
+      Represented by: Prof. Dr. Ingo Frommholz<br>
+      Supervisory authority: Bezirkshauptmannschaft Wien<br>
+      Purpose: Promotion of research and innovation, particularly in tourism, sustainability, and IT.</p>
+      <p class="text-gray-700 mb-8"><em>This website provides information about the activities and projects of the Vienna Network for Research and Innovation at Modul University.</em></p>
+
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3 brand-heading">Datenschutzerklärung / Privacy Policy</h2>
+      <p class="text-gray-700 mb-2">Responsible entity (Controller): VFFI / VNRI – represented by the board.</p>
+      <p class="text-gray-700 mb-2">Processed data: web server logs (IP address, date/time, browser) and contact form data (name, email, optional message).</p>
+      <p class="text-gray-700 mb-2">Purpose of processing: responding to inquiries and managing membership requests.</p>
+      <p class="text-gray-700 mb-2">Legal basis: Art. 6(1)(a) GDPR (consent) and Art. 6(1)(b) GDPR (pre-contractual relation).</p>
+      <p class="text-gray-700 mb-2">Storage duration: data are kept only as long as necessary for the purpose or statutory retention period.</p>
+      <p class="text-gray-700 mb-2">Rights: access, rectification, deletion, restriction, data portability, withdrawal of consent.</p>
+      <p class="text-gray-700 mb-2">Contact for data requests: admin@ri-hub.ac.at</p>
+      <p class="text-gray-700">No cookies, analytics, or third-party tracking tools are used on this site.</p>
+    </div>
+  </section>
+
+  <script>
+    const en = {
+      nameLong: "Vienna Network for Research and Innovation at Modul University (VNRI)",
+      nameLongAlt: "Verein zur Förderung der Forschung und Innovation der Modul University Vienna (VFFI)",
+      nav: { home: "Home", about: "About", activities: "Activities", projects: "Projects", membership: "Membership", contact: "Contact" },
+      hero: { kicker: "Research • Innovation • Collaboration", title: "Connecting MU Vienna researchers with industry and society", subtitle: "We are a non-profit association fostering interdisciplinary research and translating insights into practice across tourism, sustainability, and information technology.", cta: "Explore our work" },
+      home: { lead: "The VNRI/VFFI supports Modul University Vienna’s academic community with a friendly, professional network for research and development.", bullets: [
+        "Promote interdisciplinary collaboration and open exchange.",
+        "Advance innovation in tourism, sustainability, and information technology.",
+        "Strengthen links between research, industry partners, and civil society.",
+      ]},
+      about: { title: "About", intro: "We are a community of MU Vienna researchers and partners committed to excellent, impactful research.", teamTitle: "Our Team", teamIntro: "Board and coordinators (expandable with names/photos later):", team: [
+        { role: "Chair", name: "—", desc: "Leads the association and represents VNRI/VFFI externally." },
+        { role: "Vice-Chair", name: "—", desc: "Supports strategy and partnerships." },
+        { role: "Secretary", name: "—", desc: "Documentation and member communications." },
+        { role: "Treasurer", name: "—", desc: "Financial stewardship and compliance." },
+      ]},
+      activities: { title: "Activities", intro: "We support and organize formats that move research forward and make it visible:", list: [
+        "Coordination and implementation of research & development projects",
+        "Expert consultations and contributions to policy and public debate",
+        "Scientific and public-facing events: conferences, workshops, and seminars",
+        "Research communication and dissemination of results",
+        "Maintenance and further development of the open data platform TourMIS",
+        "Support for early-career researchers and students (mentoring, thesis projects, research assistantships)",
+      ]},
+      projects: { title: "Projects", intro: "Our members contribute to national and international projects, with emphasis on:", topics: [
+        "Sustainable tourism development",
+        "Digital innovation & information systems",
+        "Environmental and social sustainability",
+        "Data analytics and smart technologies",
+      ], outro: "We welcome interdisciplinary collaborations within MU and with external partners. Get in touch to discuss ideas." },
+      membership: { title: "Membership", intro: "Membership is open to individuals and institutions aligned with our objectives.", typesTitle: "We distinguish:", types: [
+        { name: "Ordinary members", desc: "active contributors to the association’s research activities" },
+        { name: "Extraordinary members", desc: "supporters through enhanced membership fees" },
+        { name: "Honorary members", desc: "individuals recognized for outstanding services to the association" },
+      ], howToJoin: "Interested in joining? Send us a short note with your affiliation and interests. The board reviews applications on a rolling basis.", mailto: "mailto:admin@ri-hub.ac.at?subject=VNRI%20Membership%20Inquiry", button: "Contact the board" },
+      contact: { title: "Contact", intro: "Have a question or want to join? Use the form and we’ll get back to you.", name: "Your name", email: "Email", message: "Message (optional)", join: "I’d like to apply for membership", send: "Send" },
+      footer: { line1: "VNRI/VFFI – Vienna Network for Research and Innovation at Modul University", line2: "Non-profit association based in Vienna" }
+    };
+
+    const de = {
+      nameLong: "Verein zur Förderung der Forschung und Innovation der Modul University Vienna (VFFI)",
+      nameLongAlt: "Vienna Network for Research and Innovation at Modul University (VNRI)",
+      nav: { home: "Startseite", about: "Über uns", activities: "Aktivitäten", projects: "Projekte", membership: "Mitgliedschaft", contact: "Kontakt" },
+      hero: { kicker: "Forschung • Innovation • Zusammenarbeit", title: "Wir vernetzen Forschende der MU Vienna mit Wirtschaft und Gesellschaft", subtitle: "Als gemeinnütziger Verein fördern wir interdisziplinäre Forschung und bringen Erkenntnisse in die Praxis – in Tourismus, Nachhaltigkeit und Informationstechnologie.", cta: "Mehr erfahren" },
+      home: { lead: "Der VNRI/VFFI unterstützt die akademische Community der Modul University Vienna mit einem offenen, professionellen Netzwerk für Forschung und Entwicklung.", bullets: [
+        "Interdisziplinäre Zusammenarbeit und offener Austausch",
+        "Innovationen in Tourismus, Nachhaltigkeit und Informationstechnologie",
+        "Brücken zwischen Forschung, Industriepartnern und Zivilgesellschaft",
+      ]},
+      about: { title: "Über uns", intro: "Wir sind eine Gemeinschaft von MU-Forschenden und Partnern, die exzellente, wirksame Forschung vorantreibt.", teamTitle: "Unser Team", teamIntro: "Vorstand und Koordination (Namen/Fotos können später ergänzt werden):", team: [
+        { role: "Obfrau/Obmann", name: "—", desc: "Leitet den Verein und vertritt VNRI/VFFI nach außen." },
+        { role: "Stellvertretung", name: "—", desc: "Unterstützt Strategie und Partnerschaften." },
+        { role: "Schriftführung", name: "—", desc: "Dokumentation und Mitgliederkommunikation." },
+        { role: "Kassier/in", name: "—", desc: "Finanzverantwortung und Compliance." },
+      ]},
+      activities: { title: "Aktivitäten", intro: "Wir unterstützen und organisieren Formate, die Forschung voranbringen und sichtbar machen:", list: [
+        "Planung und Durchführung von Forschungs- und Entwicklungsprojekten",
+        "Expertenkonsultationen und Beiträge zu Politik und öffentlicher Debatte",
+        "Wissenschaftliche und populärwissenschaftliche Events: Konferenzen, Workshops, Seminare",
+        "Wissenschaftskommunikation und Veröffentlichung von Ergebnissen",
+        "Pflege und Weiterentwicklung der offenen Datenplattform TourMIS",
+        "Unterstützung von Nachwuchsforschenden und Studierenden (Mentoring, Abschlussarbeiten, HiWi-Tätigkeiten)",
+      ]},
+      projects: { title: "Projekte", intro: "Unsere Mitglieder arbeiten in nationalen und internationalen Projekten – mit Schwerpunkten in:", topics: [
+        "Nachhaltige Tourismusentwicklung",
+        "Digitale Innovation & Informationssysteme",
+        "Umwelt- und Sozialnachhaltigkeit",
+        "Datenanalyse und intelligente Technologien",
+      ], outro: "Wir freuen uns über interdisziplinäre Kooperationen innerhalb der MU und mit externen Partnern. Sprechen Sie uns an." },
+      membership: { title: "Mitgliedschaft", intro: "Die Mitgliedschaft steht Personen und Institutionen offen, die unsere Ziele teilen.", typesTitle: "Wir unterscheiden:", types: [
+        { name: "Ordentliche Mitglieder", desc: "aktive Mitwirkung an den Forschungsaktivitäten des Vereins" },
+        { name: "Außerordentliche Mitglieder", desc: "Unterstützer:innen durch erhöhte Mitgliedsbeiträge" },
+        { name: "Ehrenmitglieder", desc: "Persönlichkeiten mit besonderen Verdiensten um den Verein" },
+      ], howToJoin: "Interesse? Senden Sie uns kurz Ihre Zugehörigkeit und Interessen. Der Vorstand prüft Anträge laufend.", mailto: "mailto:admin@ri-hub.ac.at?subject=VFFI%20Mitgliedschaft", button: "Vorstand kontaktieren" },
+      contact: { title: "Kontakt", intro: "Fragen oder Interesse an einer Mitgliedschaft? Nutzen Sie das Formular – wir melden uns.", name: "Ihr Name", email: "E-Mail", message: "Nachricht (optional)", join: "Ich möchte Mitglied werden", send: "Senden" },
+      footer: { line1: "VNRI/VFFI – Verein zur Förderung der Forschung und Innovation der Modul University Vienna", line2: "Gemeinnütziger Verein mit Sitz in Wien" }
+    };
+
+    let current = en;
+
+    function render() {
+      const $ = (id) => document.getElementById(id);
+      $('nameLong').textContent = current.nameLong;
+      $('nameLongAlt').textContent = current.nameLongAlt;
+      $('navHome').textContent = current.nav.home;
+      $('navAbout').textContent = current.nav.about;
+      $('navActivities').textContent = current.nav.activities;
+      $('navProjects').textContent = current.nav.projects;
+      $('navMembership').textContent = current.nav.membership;
+      $('navContact').textContent = current.nav.contact;
+      $('langToggle').textContent = current === en ? 'DE' : 'EN';
+
+      $('heroKicker').textContent = current.hero.kicker;
+      $('heroTitle').textContent = current.hero.title;
+      $('heroSubtitle').textContent = current.hero.subtitle;
+      $('heroCta').textContent = current.hero.cta;
+
+      $('homeLead').textContent = current.home.lead;
+      const bullets = current.home.bullets.map(b=>`<div class=\"p-6 rounded-2xl bg-gray-50 border shadow-sm\"><p class=\"font-medium\">${b}</p></div>`).join('');
+      $('homeBullets').innerHTML = bullets;
+
+      $('aboutTitle').textContent = current.about.title;
+      $('aboutIntro').textContent = current.about.intro;
+      $('teamTitle').textContent = current.about.teamTitle;
+      $('teamIntro').textContent = current.about.teamIntro;
+      $('teamGrid').innerHTML = current.about.team.map(p=>`<div class=\"p-5 rounded-2xl bg-gray-50 border shadow-sm\"><div class=\"text-sm text-gray-500\">${p.role}</div><div class=\"font-semibold\">${p.name}</div><div class=\"text-sm text-gray-700\">${p.desc}</div></div>`).join('');
+
+      $('activitiesTitle').textContent = current.activities.title;
+      $('activitiesIntro').textContent = current.activities.intro;
+      $('activitiesList').innerHTML = current.activities.list.map(i=>`<li class=\"leading-relaxed\">${i}</li>`).join('');
+
+      $('projectsTitle').textContent = current.projects.title;
+      $('projectsIntro').textContent = current.projects.intro;
+      $('projectsGrid').innerHTML = current.projects.topics.map(t=>`<div class=\"p-6 rounded-2xl bg-gray-50 border shadow-sm\"><p class=\"font-medium\">${t}</p></div>`).join('');
+      $('projectsOutro').textContent = current.projects.outro;
+
+      $('membershipTitle').textContent = current.membership.title;
+      $('membershipIntro').textContent = current.membership.intro;
+      $('typesTitle').textContent = current.membership.typesTitle;
+      $('typesGrid').innerHTML = current.membership.types.map(t=>`<div class=\"p-6 rounded-2xl bg-gray-50 border shadow-sm\"><div class=\"font-semibold mb-1\">${t.name}</div><div class=\"text-sm text-gray-700\">${t.desc}</div></div>`).join('');
+      $('howToJoin').textContent = current.membership.howToJoin;
+      $('mailtoBoard').href = current.membership.mailto;
+      $('mailtoBoard').textContent = current.membership.button;
+
+      $('contactTitle').textContent = current.contact.title;
+      $('contactIntro').textContent = current.contact.intro;
+      $('labelName').textContent = current.contact.name;
+      $('labelEmail').textContent = current.contact.email;
+      $('labelMessage').textContent = current.contact.message;
+      $('labelJoin').textContent = current.contact.join;
+      $('sendBtn').textContent = current.contact.send;
+
+      $('footerLine1').textContent = current.footer.line1;
+      $('footerLine2').textContent = current.footer.line2;
+    }
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      current = current === en ? de : en;
+      render();
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const join = document.getElementById('join').checked;
+      const subject = join ? `${current.nav.membership} / ${current.contact.title}` : current.contact.title;
+      const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0AJoin: ${join ? 'Yes' : 'No'}%0D%0A%0D%0A${message}`;
+      const mailto = `mailto:admin@ri-hub.at?subject=${encodeURIComponent(subject)}&body=${body}`;
+      window.location.href = mailto;
+    });
+
+    // initial render
+    render();
+  </script>
+</body>
+</html>

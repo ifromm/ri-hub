@@ -1,0 +1,14 @@
+# Prevent crawling and indexing by all user agents (search engines and automated agents)
+# This disallows access to the entire site.
+User-agent: *
+Disallow: /
+
+# Explicitly block some well-known crawlers/AI agents (harmless if not recognized)
+User-agent: Googlebot
+Disallow: /
+User-agent: Bingbot
+Disallow: /
+User-agent: OpenAI
+Disallow: /
+User-agent: GPTBot
+Disallow: /
